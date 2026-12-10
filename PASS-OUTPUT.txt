@@ -1,0 +1,7 @@
+PASS 100 C to F -> 212.0 
+PASS -40 C to F -> -40.0 
+PASS 0 C to F -> 32.0 
+PASS 10 km to miles -> 6.21371 
+PASS 0 km to miles -> 0.0 
+PASS 5 kg to pounds -> 11.0231 
+6 of 6 checks passed.

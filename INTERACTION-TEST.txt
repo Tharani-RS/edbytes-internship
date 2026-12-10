@@ -1,0 +1,15 @@
+Unit converter practice. Type q to quit.
+  1. Celsius to Fahrenheit
+  2. Kilometres to miles
+  3. Kilograms to pounds
+Choose 1-3 or q: Unknown choice. Please choose 1, 2, 3 or q.
+  1. Celsius to Fahrenheit
+  2. Kilometres to miles
+  3. Kilograms to pounds
+Choose 1-3 or q: Enter the value to convert: Input cannot be blank. Please enter a number.
+Enter the value to convert: Invalid input. Please enter a valid number (for example, 12.5).
+Enter the value to convert: 212.00 F
+  1. Celsius to Fahrenheit
+  2. Kilometres to miles
+  3. Kilograms to pounds
+Choose 1-3 or q: Goodbye.
