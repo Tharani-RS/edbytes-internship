@@ -1,0 +1,42 @@
+# Sample command-line session
+
+The commands below were run in order. The normal session uses the supplied sample tasks.
+
+$ python todo.py list
+1. [x] Read chapter 1 of the sample handbook
+2. [ ] Write three practice functions
+3. [ ] Tidy the project folder
+
+$ python todo.py add Plan a weekend study timetable
+Added task: Plan a weekend study timetable
+
+$ python todo.py list
+1. [x] Read chapter 1 of the sample handbook
+2. [ ] Write three practice functions
+3. [ ] Tidy the project folder
+4. [ ] Plan a weekend study timetable
+
+$ python todo.py done 4
+Completed task 4: Plan a weekend study timetable
+
+$ python todo.py list
+1. [x] Read chapter 1 of the sample handbook
+2. [ ] Write three practice functions
+3. [ ] Tidy the project folder
+4. [x] Plan a weekend study timetable
+
+## Input validation
+
+$ python todo.py add
+Please provide a task title. Example: python todo.py add Buy groceries
+
+$ python todo.py done two
+'two' is not a valid task number. Please use a number.
+
+$ python todo.py done 99
+Task number must be between 1 and 4.
+
+## Missing-file test
+
+$ python todo.py list  # tasks.json temporarily renamed to tasks-backup.json
+Your to-do list is empty.
