@@ -1,0 +1,2 @@
+Word report for no-such-file.txt
+Sorry, the file 'no-such-file.txt' was not found. Please check the file name and try again.

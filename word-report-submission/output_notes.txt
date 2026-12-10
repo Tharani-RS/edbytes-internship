@@ -1,0 +1,9 @@
+Word report for notes.txt
+Lines: 11
+Words: 108
+Top 5 words:
+the: 8
+and: 6
+reading: 5
+books: 4
+library: 3
